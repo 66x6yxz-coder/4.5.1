@@ -1,0 +1,109 @@
+{
+  "hubPort": 5000,
+  "profile": "auto",
+  "botsPerProxy": 2,
+  "count": null,
+  "botName": null,
+  "fpTz": "Europe/Berlin|-60",
+  "proxies": [],
+  "gameUrl": null,
+  "pageOrigin": null,
+  "testUrl": "wss://213-245-254-51-ip.gota.io:1503",
+  "mouseHz": 25,
+  "splitStaggerMs": [
+    45,
+    70
+  ],
+  "respawnDelayMs": [
+    15000,
+    45000
+  ],
+  "joinMode": "instant",
+  "transport": "utls",
+  "connectStaggerMs": [
+    1000,
+    2500
+  ],
+  "perIpJoinGapMs": 3000,
+  "spawnStaggerMs": [
+    800,
+    1600
+  ],
+  "despawnStaggerMs": [
+    300,
+    800
+  ],
+  "handshake": {
+    "sendClientHello": true,
+    "nameAtConnect": true,
+    "pingIntervalMs": 25000,
+    "challengeTimeoutMs": 5000,
+    "e2DelayMs": [
+      20,
+      80
+    ],
+    "d7DelayMs": [
+      5,
+      15
+    ],
+    "e5Style": "rtt",
+    "send7e": true,
+    "sevenEDelayMs": [
+      80,
+      150
+    ],
+    "sendD9": false,
+    "d9DelayMs": [
+      8,
+      20
+    ],
+    "preAuthMouse": true,
+    "send68": true,
+    "mouseAtConnect": false,
+    "e2FrameStyle": "capture",
+    "sendLegacyHello": false,
+    "legacyVersionString": "Gota.io 3.2.13",
+    "wsDeflate": true
+  },
+  "stdKeys": {
+    "ivA": null,
+    "ivB": null
+  },
+  "verbose": false,
+  "testMode": false,
+  "cellAutoRespawn": true,
+  "cellRespawnDelayMs": [
+    400,
+    1200
+  ],
+  "maxDeathsPerSocket": 12,
+  "cloneHoldWhileBrowserInGame": false,
+  "botsPerDonor": 1,
+  "proxiesFile": "proxies.txt",
+  "refusalWaveThreshold": 3,
+  "refusalWaveWindowMs": 10000,
+  "refusalWavePauseMs": 30000,
+  "maxPerGateway": 4,
+  "gatewayStormThreshold": 3,
+  "gatewayStormWindowMs": 20000,
+  "gatewayCoolMs": 90000,
+  "autoWarm": true,
+  "botNames": ["robz donut"],
+  "botNamesMode": "split",
+  "nslKey": "nsl_SDV-FvA-ynQP-zuif8K7SC5QME56pn9u",
+  "nslKeys": [
+    "nsl_SDV-FvA-ynQP-zuif8K7SC5QME56pn9u",
+    "nsl_DfQi07zR0Q2xWjX4scyhCRHo3JYt7SFb",
+    "nsl_GFTwRwmNLOpJbGg3oWvrmyPT7HYye19a"
+  ],
+  "warmSolveConcurrency": 20,
+  "warmAtOnce": 20,
+  "warmLean": true,
+  "dialWarmOnly": true,
+  "globalJoinGapMs": 8000,
+  "exitFlagCooldownMs": 7200000,
+  "invalidSessionWaveWindowMs": 300000,
+  "invalidSessionWaveThreshold": 3,
+  "invalidSessionWavePauseMs": 600000,
+  "inputWander": true
+}
